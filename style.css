@@ -1,0 +1,76 @@
+body{
+    background-color: rgb(0, 48, 99);
+    color: white;
+    margin: 0px;
+}
+h1{
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+}
+.mini{
+    font-size: small;
+}
+
+
+.navbar ul{
+    list-style-type: none;
+    background-color:rgb(58, 105, 156);
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    text-align: center;
+
+}
+.navbar a:hover{
+    background-color:  rgb(0, 48, 99);
+}
+.navbar li{
+    float: left;
+}
+.Aboutme h2{
+text-align: center;
+font-family: 'Courier New', Courier, monospace;
+}
+.Aboutme p{
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.space{
+    background-color: rgb(96, 163, 235);
+    display: flex;
+    justify-content: space-between;
+
+}
+.space h2{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bold;
+    font-size: 75px;
+}
+.Aboutme{
+    margin: 20px;
+}
+#button:hover{
+    background-color: red;
+    color: white;
+}
+#questions{ 
+    font-family:'Times New Roman', Times, serif;
+    margin : 0px;
+    background-color: rgb(171, 0, 114);
+}
+#button{
+    margin: 10px;
+}
+h4{
+    text-align: center;
+    font-family:unset;
+    font-style: oblique;
+    font-weight: bold;
+}
